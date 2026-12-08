@@ -9,7 +9,7 @@ Proyek UTS Machine Learning: klasifikasi multikelas (supervised learning) untuk 
 - **Ukuran:** 2111 baris, 17 kolom (16 fitur dan 1 target `NObeyesdad`)
 - **Catatan:** sekitar 77% data bersifat sintetis (SMOTE), sehingga performa pada data nyata dapat berbeda.
 
-## Paper Rujukan
+## Paper Rujukan.
 - Palechor, F. M., & De la Hoz Manotas, A. (2019). Dataset for estimation of obesity levels based on eating habits and physical condition in individuals from Colombia, Peru and Mexico. *Data in Brief*. DOI: https://doi.org/10.1016/j.dib.2019.104344 (tersedia di PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6710633/)
 
 ## Model dan Hasil
