@@ -1,0 +1,11 @@
+,precision,recall,f1-score,support
+Insufficient_Weight,1.0,0.9434,0.9709,53.0
+Normal_Weight,0.791,0.9298,0.8548,57.0
+Obesity_Type_I,0.9853,0.9571,0.971,70.0
+Obesity_Type_II,1.0,1.0,1.0,60.0
+Obesity_Type_III,1.0,0.9846,0.9922,65.0
+Overweight_Level_I,0.9057,0.8727,0.8889,55.0
+Overweight_Level_II,0.9464,0.9138,0.9298,58.0
+accuracy,0.945,0.945,0.945,0.945
+macro avg,0.9469,0.9431,0.944,418.0
+weighted avg,0.9492,0.945,0.9461,418.0

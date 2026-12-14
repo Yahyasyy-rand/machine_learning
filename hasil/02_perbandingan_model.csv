@@ -1,0 +1,5 @@
+Model,Akurasi CV (rata-rata),Std CV,Akurasi Data Uji
+Random Forest,0.9371,0.0082,0.945
+Decision Tree,0.9173,0.0166,0.933
+Logistic Regression,0.8688,0.025,0.8971
+KNN,0.8197,0.0144,0.8278
