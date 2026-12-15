@@ -1,5 +1,5 @@
 # Klasifikasi Tingkat Obesitas Berdasarkan Kebiasaan Makan dan Kondisi Fisik
-Proyek UTS Machine Learning: klasifikasi multikelas (supervised learning) untuk memprediksi tujuh tingkat obesitas menggunakan Jupyter Notebook. djfyfeydfyfdefeyfdefyfdgdefjfgdfdjyfefdydhfjfdhfyfddfjydfjdefjdfjdgefdefkehdfjfdjhfdjfdfdefdefdehfdedfedfyfdkhefye
+Proyek UTS Machine Learning: klasifikasi multikelas (supervised learning) untuk memprediksi tujuh tingkat obesitas menggunakan Jupyter Notebook.
 
 ## Dataset
 - **Nama:** Estimation of Obesity Levels Based on Eating Habits and Physical Condition
